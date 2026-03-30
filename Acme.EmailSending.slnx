@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Acme.EmailSending.Application.Contracts/Acme.EmailSending.Application.Contracts.csproj" />
+    <Project Path="src/Acme.EmailSending.Application/Acme.EmailSending.Application.csproj" />
+    <Project Path="src/Acme.EmailSending.DbMigrator/Acme.EmailSending.DbMigrator.csproj" />
+    <Project Path="src/Acme.EmailSending.Domain.Shared/Acme.EmailSending.Domain.Shared.csproj" />
+    <Project Path="src/Acme.EmailSending.Domain/Acme.EmailSending.Domain.csproj" />
+    <Project Path="src/Acme.EmailSending.EntityFrameworkCore/Acme.EmailSending.EntityFrameworkCore.csproj" />
+    <Project Path="src/Acme.EmailSending.HttpApi.Client/Acme.EmailSending.HttpApi.Client.csproj" />
+    <Project Path="src/Acme.EmailSending.HttpApi/Acme.EmailSending.HttpApi.csproj" />
+    <Project Path="src/Acme.EmailSending.Web/Acme.EmailSending.Web.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Acme.EmailSending.Application.Tests/Acme.EmailSending.Application.Tests.csproj" />
+    <Project Path="test/Acme.EmailSending.Domain.Tests/Acme.EmailSending.Domain.Tests.csproj" />
+    <Project Path="test/Acme.EmailSending.EntityFrameworkCore.Tests/Acme.EmailSending.EntityFrameworkCore.Tests.csproj" />
+    <Project Path="test/Acme.EmailSending.HttpApi.Client.ConsoleTestApp/Acme.EmailSending.HttpApi.Client.ConsoleTestApp.csproj" />
+    <Project Path="test/Acme.EmailSending.TestBase/Acme.EmailSending.TestBase.csproj" />
+    <Project Path="test/Acme.EmailSending.Web.Tests/Acme.EmailSending.Web.Tests.csproj" />
+  </Folder>
+</Solution>

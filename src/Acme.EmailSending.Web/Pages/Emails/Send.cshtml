@@ -1,0 +1,52 @@
+@page
+@using Acme.EmailSending.Localization
+@using Microsoft.Extensions.Localization
+@model Acme.EmailSending.Web.Pages.Emails.SendModel
+@inject IStringLocalizer<EmailSendingResource> L
+@{
+    ViewData["Title"] = L["SendEmail"];
+}
+
+<abp-card>
+    <abp-card-header>
+        <h3>@L["SendEmail"]</h3>
+    </abp-card-header>
+    <abp-card-body>
+        @if (Model.IsSuccess.HasValue)
+        {
+            if (Model.IsSuccess.Value)
+            {
+                <abp-alert alert-type="Success">
+                    @(Model.Input.SendInBackground ? L["EmailQueuedSuccessfully"] : L["EmailSentSuccessfully"])
+                </abp-alert>
+            }
+            else
+            {
+                <abp-alert alert-type="Danger">
+                    @Model.ErrorMessage
+                </abp-alert>
+            }
+        }
+
+        <form method="post" asp-page-handler="Send">
+            @Html.AntiForgeryToken()
+
+            <abp-input asp-for="Input.To" label="@L["To"].Value" />
+            <abp-input asp-for="Input.From" label="@L["From"].Value" />
+            <abp-input asp-for="Input.Subject" label="@L["Subject"].Value" />
+
+            <div class="mb-3">
+                <label class="form-label">@L["Body"]</label>
+                <textarea asp-for="Input.Body" class="form-control" rows="6"></textarea>
+                <span asp-validation-for="Input.Body" class="text-danger"></span>
+            </div>
+
+            <abp-input asp-for="Input.IsBodyHtml" label="@L["IsBodyHtml"].Value" type="checkbox" />
+            <abp-input asp-for="Input.SendInBackground" label="@L["SendInBackground"].Value" type="checkbox" />
+
+            <abp-button button-type="Primary" type="submit">
+                <i class="fas fa-paper-plane me-1"></i> @L["SendEmail"]
+            </abp-button>
+        </form>
+    </abp-card-body>
+</abp-card>

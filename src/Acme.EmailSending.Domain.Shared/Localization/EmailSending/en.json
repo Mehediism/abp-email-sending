@@ -1,0 +1,25 @@
+{
+  "culture": "en",
+  "texts": {
+    "AppName": "EmailSending",
+    "Menu:Home": "Home",
+    "Welcome": "Welcome",
+    "LongWelcomeMessage": "Welcome to the application. This is a startup project based on the ABP framework. For more information, visit abp.io.",
+    "Menu:Emails": "Emails",
+    "Menu:SendEmail": "Send Email",
+    "Menu:EmailLogs": "Email Logs",
+    "Permission:EmailSending": "Email Sending",
+    "Permission:Emails": "Emails",
+    "Permission:Emails.Send": "Send Email",
+    "SendEmail": "Send Email",
+    "EmailLogs": "Email Logs",
+    "EmailSentSuccessfully": "Email sent successfully!",
+    "EmailQueuedSuccessfully": "Email queued as a background job successfully!",
+    "To": "To",
+    "From": "From (optional)",
+    "Subject": "Subject",
+    "Body": "Body",
+    "IsBodyHtml": "Body is HTML",
+    "SendInBackground": "Send as background job"
+  }
+}
